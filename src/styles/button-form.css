@@ -1,0 +1,12 @@
+/* Ecrã Criar/Editar botão: escolha de cor e pré-visualização. */
+/* Cores do botão */
+.swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+.swatch { width: 38px; height: 38px; border-radius: 10px; border: 1px solid #0000001a; display: grid; place-items: center; color: var(--primary-dark); padding: 0; }
+.swatch[aria-pressed="true"] { outline: 2px solid var(--primary-strong); outline-offset: 2px; }
+.swatch-custom { position: relative; background: var(--surface); color: var(--muted); font-size: 22px; cursor: pointer; overflow: hidden; }
+.swatch-custom input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; height: 100%; }
+
+/* Pré-visualização */
+.preview { display: flex; align-items: center; gap: 18px; padding: 16px; background: var(--surface-soft); border: 1px solid var(--chip-border); border-radius: var(--radius); }
+.preview-tile { width: 72px; height: 72px; border-radius: var(--radius-sm); display: grid; place-items: center; font-size: 34px; flex: none; }
+.preview strong { font-size: 17px; }

@@ -1,0 +1,43 @@
+/* Campos de formulário, teclado de emojis, alertas e avisos. */
+/* ---------- Formulários ---------- */
+.form { display: flex; flex-direction: column; gap: 18px; }
+.form-section { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.form-actions { display: flex; flex-direction: column; gap: 10px; }
+.field { display: flex; flex-direction: column; gap: 10px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.field-main { display: flex; flex-direction: column; gap: inherit; }
+.field-label { font-size: 15px; font-weight: 700; padding: 0; }
+.field-hint { font-size: 13px; color: var(--muted); margin-top: -4px; }
+.emoji-input.is-word { font-size: 16px !important; }
+
+/* Teclado de emojis */
+.emoji-keyboard { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-soft); padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.emoji-tabs { display: flex; gap: 6px; overflow-x: auto; }
+.emoji-tab { flex: 1 0 44px; height: 44px; border: 1px solid transparent; border-radius: var(--radius-sm); background: var(--surface); font-size: 22px; padding: 0; }
+.emoji-tab[aria-selected="true"] { border-color: var(--primary-strong); background: var(--soft); }
+.emoji-category { margin: 0; }
+.emoji-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 4px; max-height: 196px; overflow-y: auto; }
+.emoji-key { height: 44px; border: 1px solid transparent; border-radius: var(--radius-sm); background: none; font-size: 26px; padding: 0; line-height: 1; }
+.emoji-key:hover { background: var(--surface); }
+.emoji-key[aria-pressed="true"] { background: var(--soft); border-color: var(--primary-strong); }
+
+/* Aviso discreto debaixo da mensagem (ex.: normalização falhou). */
+.message-notice { font-size: 13px; color: var(--muted); }
+.required { color: var(--danger); }
+.field input:not([type="color"]), .message-input {
+  width: 100%; height: var(--control); padding: 0 16px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: 16px; outline: none;
+}
+.field input:focus, .message-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px #3D80F522; }
+.field input::placeholder, .message-input::placeholder { color: var(--placeholder); }
+.field input.invalid { border-color: var(--danger); }
+.field input.readonly { background: var(--surface-soft); color: var(--muted); }
+.emoji-input { font-size: 24px !important; }
+.input-with-action { position: relative; display: block; }
+.input-with-action input { padding-right: 52px !important; }
+.input-action { position: absolute; top: 0; right: 4px; height: 100%; width: 44px; border: 0; background: none; color: var(--muted); display: grid; place-items: center; }
+.field-error { display: flex; align-items: center; gap: 8px; color: var(--danger); font-size: 14px; }
+.forgot { align-self: flex-end; margin-top: -8px; font-size: 14px; }
+
+.alert { display: flex; gap: 8px; align-items: flex-start; color: var(--danger); background: #FEF3F2; border-radius: var(--radius-sm); padding: 10px 12px; font-size: 14px; }
+.alert svg { flex: none; margin-top: 1px; }
+.notice { color: #067647; font-size: 14px; }

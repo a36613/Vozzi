@@ -1,0 +1,21 @@
+/* Variáveis de cor e medida usadas em todo o CSS. Mudar aqui muda a app toda. */
+:root {
+  --bg: #F9FBFF;
+  --surface: #FFFFFF;
+  --surface-soft: #F7FAFF;
+  --ink: #19244C;
+  --muted: #52617C;
+  --placeholder: #9BA7C0;
+  --border: #E4EAF5;
+  --primary: #3D80F5;
+  --primary-strong: #3377E8;
+  --primary-dark: #245DB8;
+  --soft: #EEF5FF;
+  --chip-border: #C8DCFF;
+  --danger: #D92D20;
+  --radius: 12px;
+  --radius-sm: 10px;
+  --control: 52px;
+  --gutter: 24px;
+  color-scheme: light;
+}

@@ -1,0 +1,13 @@
+/* Ponto de entrada do CSS. A ORDEM dos imports importa: é a mesma ordem
+   do antigo styles.css, por isso o resultado visual é igual.
+   Para estilos novos, junta-os ao ficheiro do ecrã correspondente. */
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./layout.css";
+@import "./forms.css";
+@import "./button-form.css";
+@import "./buttons.css";
+@import "./success.css";
+@import "./dashboard.css";
+@import "./responsive.css";
